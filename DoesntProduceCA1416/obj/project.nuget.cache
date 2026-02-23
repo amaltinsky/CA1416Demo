@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Uy8wP6F84vg=",
+  "success": true,
+  "projectFilePath": "D:\\dev\\0\\CA1416Demo\\DoesntProduceCA1416\\DoesntProduceCA1416.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amaltinsky\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\10.0.103\\microsoft.codeanalysis.netanalyzers.10.0.103.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.AssemblyInfoInputs.cache
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.AssemblyInfo.cs
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.csproj.CoreCompileInputs.cache
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\bin\Debug\net8.0\DoesntProduceCA1416.deps.json
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\bin\Debug\net8.0\DoesntProduceCA1416.dll
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\bin\Debug\net8.0\DoesntProduceCA1416.pdb
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.dll
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\refint\DoesntProduceCA1416.dll
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\DoesntProduceCA1416.pdb
+D:\dev\0\CA1416Demo\DoesntProduceCA1416\obj\Debug\net8.0\ref\DoesntProduceCA1416.dll
